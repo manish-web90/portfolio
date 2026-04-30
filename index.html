@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Portfolio</title>
+    <style>
+        main {
+            max-width: 1020px;
+            margin: 0 auto;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            text-align: center;
+        }
+
+        .nav-bar {
+            display: flex;
+            justify-content: space-between;
+            background-color: black;
+            padding: 10px;
+            color: aliceblue;
+            align-items: center;
+        }
+
+        .inner-nav {
+            display: flex;
+            gap: 10px;
+        }
+
+        .inner-nav a {
+            color: #d44040;
+            text-decoration: underline;
+        }
+
+        section {
+            border-width: 19px;
+            background-color: #be5c5c;
+        }
+
+        .video {
+            width: 300px;
+            height: 180px;
+        }
+
+        #myfrom {
+            width: 100%;
+            text-align: center;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .myform {
+            text-align: center;
+
+
+        }
+
+        .form {
+            gap: 10px;
+            text-align: center;
+            justify-content: center;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        .form input,
+        .form select,
+        .form textarea,
+        .form button,
+        .form label {
+            font-size: 16px;
+            padding: 10px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .form button {
+            background-color: #222;
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .form button:hover {
+            background-color: #be5c5c;
+        }
+
+        @media (max-width: 768px) {
+
+            .my-cards,
+            .nav-bar {
+                flex-direction: column;
+
+            }
+        }
+
+        .my-cards {
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .my-cards .card {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .mylogo {
+            max-width: 150px;
+        }
+
+        .form-outer {
+            display: flex;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body style="margin-left: 50px ;" style="background-color:white;">
+    <main>
+
+        <h1 style="background-color: rgb(152, 43, 79); color: white; padding: 20px; margin: 0;">My Portfolio</h1>
+
+        <nav class="nav-bar">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_0Y8USqpECi2u0LVUCu4I3Gk89YVOD1aK-g&s"
+                alt="image" class="mylogo">
+            <div class="inner-nav">
+                <a href="#abouthobby" target="_blank">Home</a>
+                <a href="https://open.spotify.com/" target="_blank">about me</a>
+                <a href="https://bisma.in/" target="_blank">College</a>
+                <a href="myform">Contact Us</a>
+            </div>
+        </nav>
+        <section style="background-color: rgb(152, 43, 79);" id="aboutme" class="myclass">
+            <h1>My details </h1>
+            <div class="my-cards">
+                <div class="card">
+                    <h1>My Name Is manish.</h1>
+                    <h3>I'm from 2nd Semester and from BCA Stream</h3>
+                    <p>I'm from Jaipur and my college name is Biyani College , Jaipur</p>
+                </div>
+                <div class="card">
+                    <h1>my hobbies</h1>
+                    <h3>i'm Playing Basketball</h3>
+                    <p>I Like To Play Basketball</p>
+                </div>
+            </div>
+        </section>
+
+        <section style="background-color: #983131(152, 43, 79);" id="aboutme" class="myclass">
+            <h1>my progress report</h1>
+            <div class="my-cards">
+                <div class="card">
+                    <label>My HTML Progress</label>
+                    <progress value="70" max="100"></progress>
+                </div>
+                <div class="card">
+                    <label>MY Course Progress</label>
+                    <meter value="7" min="3" max="10" low="4" high="7"></meter>
+
+                </div>
+        </section>
+
+        <br>
+        <section class="align-center">
+            <video loop controls class="video" style="margin-left: 30%;">
+                <source src="protfolio video.mp4" type="video/mp4">
+            </video>
+        </section>
+
+        <section class="align-center">
+            <audio loop controls style="margin-left: 30%; ">
+                <source src="protfolio.mp3" type="audio/mpeg">
+            </audio>
+        </section><br>
+
+        <section class="myform" id="myfrom">
+            <h3>Contact us</h3>
+            <div class="form-outer">
+                <div class="my details">
+                    <h3>My Email:</h3>
+                    <p>hello@manishmeena.com</p>
+                    <h3>My Phone No.:</h3>
+                    <p>+91 90248 03746</p>
+                </div>
+
+
+                <form class="form">
+                    <input id="name" type="text" name="text" placeholder="Your Name"><br><br>
+                    <input id="email" type="email" name="email" placeholder="Your Email"><br><br>
+                    <input TYPE="DATE" NAME="DATE"><br><br>
+                    <select>
+                        <option>Choose Your course</option>
+                        <option>BCA</option>
+                        <option>B.SC</option>
+                        <option>B.COM</option>
+                    </select><br><br>
+                    <input list="browsers" id="mylist" placeholder="Select your year"><br><br>
+                    <datalist id="browsers">
+                        <option>1st year</option>
+                        <option>2nd year</option>
+                        <option>3rd Year</option>
+                        <option>4th year</option>
+                    </datalist> <br><br>
+
+                    <textarea id="textarea" rows="4" placeholder="Your Message"></textarea><br><br>
+                    <button type="submit">Submit</button><br><br>
+                </form>
+            </div>
+        </section>
+
+        <br>
+        <section>
+            <details>
+                <summary>I have a secret</summary>
+                <p><strong>es college me addmission mat lena</strong></p>
+            </details>
+        </section></br>
+
+        <section><br>
+            <b><label>My HTML Progress</label>
+                <progress></progress>
+        </section>
+        <section>
+            <label>MY Course Progress</label>
+            <meter value="7" min="3" max="10" low="4" high="7"></meter>
+        </section></b>
+        </br>
+
+        <section>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Sr. No.</th>
+                        <th>Student Name</th>
+                        <th>Student Class</th>
+                        <th>Hobby</th>
+                        <th>Progress</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Manish </td>
+                        <td>1st Year</td>
+                        <td>Basketball</td>
+                        <td>90%
+                            <progress value="90" max="100"></progress>
+                        </td>
+
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Lucky</td>
+                        <td>2nd year</td>
+                        <td>Cricket</td>
+                        <td>85%
+                            <progress value="85" max="100"></progress>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <p id="my Title">hello, my name is manish</p>
+    <input id="myTitle" type="text" name="text" placeholder="Enter your text here...">
+    <button onclick="changeText()">Click to transform</button>
+
+    <p id="showQuote"></p>
+
+    <script>
+        let my = document.getElementById("form")
+
+        my.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            let myName = document.getElementById("name");
+            let myEmail = document.getElementById("email");
+            let myTextarea = document.getElementById("textarea")
+
+            let nameValue = myName.value;
+            let emailValue = myEmail.value;
+            let textareaValue = myTextarea.value;
+
+            if (nameValue === "" || emailValue === "" || textareaValue === "") {
+                alert("Enter values first");
+            }
+
+            else {
+                alert("success!!");
+            }
+
+        });
+
+
+    </script>
+</body>
+
+</html>
